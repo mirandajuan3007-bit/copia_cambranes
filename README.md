@@ -9,46 +9,47 @@ Lo que voy a hacer es el diseño de la base de datos, estableciendo relaciones e
 
 ### User
 
--id
--name
--email
--password
--role
+- id
+- name
+- email
+- password
+- role
 
 ### Paciente
 
--id
--name
--folio
+- id
+- name
+- folio
 
 ### Terapeuta
--id
--user_id
--especialidad
+- id
+- user_id
+- especialidad
 ### Room
 
--id
--name
--Appointment
--id
--paciente_id
--terapeuta_id
--room_id
--fecha_hora
--status
--created_by (secretaria_id)
--created_at
--updated_at
--No se utilizará una tabla llamada appointment_borrados.
+- id
+- name
+- Appointment
+- id
+- paciente_id
+- terapeuta_id
+- room_id
+- fecha_hora
+- status
+- created_by (secretaria_id)
+- created_at
+- updated_at
+- No se utilizará una tabla llamada appointment_borrados.
 
 ### Appointment_Status
--id
--name (ACTIVE, CANCELLED, COMPLETED)
+- id
+- name (ACTIVE, CANCELLED, COMPLETED)
 
 ## 2. Relaciones (conceptuales)
 
--users (1) ─── (N) appointments ← created_by
--patients (1) ─── (N) appointments
--therapists (1) ─── (N) appointments
--rooms (1) ─── (N) appointments
--La tabla appointments conecta patient, therapist y room (cada cita tiene exactamente uno de cada).
+- users (1) ─── (N) appointments ← created_by
+- patients (1) ─── (N) appointments
+- therapists (1) ─── (N) appointments
+- rooms (1) ─── (N) appointments
+- La tabla appointments conecta patient, therapist y room (cada cita tiene exactamente uno de cada).
+ 
