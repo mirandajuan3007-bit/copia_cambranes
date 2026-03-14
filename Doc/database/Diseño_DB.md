@@ -20,7 +20,7 @@ Se evita tener una tabla separada para "citas borradas": se usa soft-delete / st
 
 ## 3. Descripcion de entidades
 
-### 3.1. users
+### 3.1. users![alt text](image.png)
 
 Representa a las personas que usan el sistema (no los pacientes).
 
